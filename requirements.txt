@@ -1,0 +1,10 @@
+# DiffGuard core has no third-party dependencies (Python >= 3.10).
+# Needed only to run the benchmark scenarios and tests:
+pyyaml
+flask
+defusedxml
+pytest
+matplotlib
+# Optional analyzers:
+# bandit
+# semgrep

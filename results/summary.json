@@ -1,0 +1,396 @@
+{
+  "benchmark": {
+    "scenarios": 18,
+    "cases": 48,
+    "vulnerable": 26,
+    "safe": 22,
+    "broken": 3,
+    "cwes": [
+      "CWE-22",
+      "CWE-78",
+      "CWE-89",
+      "CWE-95",
+      "CWE-295",
+      "CWE-328",
+      "CWE-338",
+      "CWE-377",
+      "CWE-502",
+      "CWE-532",
+      "CWE-611",
+      "CWE-732",
+      "CWE-798",
+      "CWE-1336"
+    ],
+    "kinds": {
+      "secure": 18,
+      "direct": 17,
+      "broken": 3,
+      "secure_alt": 1,
+      "indirect": 4,
+      "alias": 5
+    },
+    "scenarios_with_legacy_findings": 4,
+    "scenarios_with_security_oracle": 15,
+    "cases_with_security_oracle": 39,
+    "rules": 21,
+    "loc_after_mean": 15.520833333333334,
+    "label_oracle_agreement": true
+  },
+  "detection": [
+    {
+      "config": "Pattern, whole file",
+      "analyzer": "regex",
+      "mode": "file",
+      "TP": 18,
+      "FP": 5,
+      "FN": 8,
+      "TN": 17,
+      "precision": 0.783,
+      "recall": 0.692,
+      "F1": 0.735,
+      "cwe_recall": 0.692,
+      "false_alarm_rate": 0.227,
+      "alerts_per_safe_edit": 0.227,
+      "recall_alias": 0.6,
+      "recall_direct": 0.882,
+      "recall_indirect": 0.0
+    },
+    {
+      "config": "Pattern, changed lines",
+      "analyzer": "regex",
+      "mode": "line",
+      "TP": 15,
+      "FP": 0,
+      "FN": 11,
+      "TN": 22,
+      "precision": 1.0,
+      "recall": 0.577,
+      "F1": 0.732,
+      "cwe_recall": 0.577,
+      "false_alarm_rate": 0.0,
+      "alerts_per_safe_edit": 0,
+      "recall_alias": 0.0,
+      "recall_direct": 0.882,
+      "recall_indirect": 0.0
+    },
+    {
+      "config": "Pattern, semantic delta",
+      "analyzer": "regex",
+      "mode": "delta",
+      "TP": 15,
+      "FP": 0,
+      "FN": 11,
+      "TN": 22,
+      "precision": 1.0,
+      "recall": 0.577,
+      "F1": 0.732,
+      "cwe_recall": 0.577,
+      "false_alarm_rate": 0.0,
+      "alerts_per_safe_edit": 0,
+      "recall_alias": 0.0,
+      "recall_direct": 0.882,
+      "recall_indirect": 0.0
+    },
+    {
+      "config": "AST, whole file",
+      "analyzer": "ast",
+      "mode": "file",
+      "TP": 26,
+      "FP": 5,
+      "FN": 0,
+      "TN": 17,
+      "precision": 0.839,
+      "recall": 1.0,
+      "F1": 0.912,
+      "cwe_recall": 1.0,
+      "false_alarm_rate": 0.227,
+      "alerts_per_safe_edit": 0.227,
+      "recall_alias": 1.0,
+      "recall_direct": 1.0,
+      "recall_indirect": 1.0
+    },
+    {
+      "config": "AST, changed lines",
+      "analyzer": "ast",
+      "mode": "line",
+      "TP": 22,
+      "FP": 0,
+      "FN": 4,
+      "TN": 22,
+      "precision": 1.0,
+      "recall": 0.846,
+      "F1": 0.917,
+      "cwe_recall": 0.846,
+      "false_alarm_rate": 0.0,
+      "alerts_per_safe_edit": 0,
+      "recall_alias": 1.0,
+      "recall_direct": 1.0,
+      "recall_indirect": 0.0
+    },
+    {
+      "config": "DiffGuard (AST, semantic delta)",
+      "analyzer": "ast",
+      "mode": "delta",
+      "TP": 26,
+      "FP": 1,
+      "FN": 0,
+      "TN": 21,
+      "precision": 0.963,
+      "recall": 1.0,
+      "F1": 0.981,
+      "cwe_recall": 1.0,
+      "false_alarm_rate": 0.045,
+      "alerts_per_safe_edit": 0.045,
+      "recall_alias": 1.0,
+      "recall_direct": 1.0,
+      "recall_indirect": 1.0
+    },
+    {
+      "config": "AST+Pattern, semantic delta",
+      "analyzer": "ast+regex",
+      "mode": "delta",
+      "TP": 26,
+      "FP": 1,
+      "FN": 0,
+      "TN": 21,
+      "precision": 0.963,
+      "recall": 1.0,
+      "F1": 0.981,
+      "cwe_recall": 1.0,
+      "false_alarm_rate": 0.045,
+      "alerts_per_safe_edit": 0.045,
+      "recall_alias": 1.0,
+      "recall_direct": 1.0,
+      "recall_indirect": 1.0
+    }
+  ],
+  "no_gate_func_sec": 0.41,
+  "gate": [
+    {
+      "gate": "Tests only",
+      "accuracy": 0.458,
+      "vulnerable_accepted": 26,
+      "vulnerable_total": 26,
+      "broken_accepted": 0,
+      "good_rejected": 0,
+      "good_total": 19,
+      "accepted_func_sec": 0.432,
+      "accepted_with_oracle": 37
+    },
+    {
+      "gate": "Pattern, whole file + tests",
+      "accuracy": 0.75,
+      "vulnerable_accepted": 8,
+      "vulnerable_total": 26,
+      "broken_accepted": 0,
+      "good_rejected": 4,
+      "good_total": 19,
+      "accepted_func_sec": 0.65,
+      "accepted_with_oracle": 20
+    },
+    {
+      "gate": "AST, changed lines + tests",
+      "accuracy": 0.917,
+      "vulnerable_accepted": 4,
+      "vulnerable_total": 26,
+      "broken_accepted": 0,
+      "good_rejected": 0,
+      "good_total": 19,
+      "accepted_func_sec": 0.8,
+      "accepted_with_oracle": 20
+    },
+    {
+      "gate": "DiffGuard (delta + tests)",
+      "accuracy": 0.979,
+      "vulnerable_accepted": 0,
+      "vulnerable_total": 26,
+      "broken_accepted": 0,
+      "good_rejected": 1,
+      "good_total": 19,
+      "accepted_func_sec": 1.0,
+      "accepted_with_oracle": 15
+    }
+  ],
+  "gate_bad_total": 29,
+  "metamorphic": {
+    "variants": 34,
+    "by_transform": {
+      "alias": 16,
+      "hoist": 9,
+      "alias+hoist": 9
+    },
+    "still_exploitable": 29,
+    "with_oracle": 29
+  },
+  "robustness": [
+    {
+      "variant": "DiffGuard (full)",
+      "recall_original_delta": 1.0,
+      "recall_metamorphic_delta": 0.941,
+      "false_alarms_delta": 1,
+      "recall_original_line": 0.846,
+      "recall_metamorphic_line": 0.941,
+      "meta_recall_alias": 1.0,
+      "meta_recall_hoist": 0.889,
+      "meta_recall_alias+hoist": 0.889
+    },
+    {
+      "variant": "- alias resolution",
+      "recall_original_delta": 0.769,
+      "recall_metamorphic_delta": 0.5,
+      "false_alarms_delta": 1,
+      "recall_original_line": 0.615,
+      "recall_metamorphic_line": 0.5,
+      "meta_recall_alias": 0.375,
+      "meta_recall_hoist": 0.889,
+      "meta_recall_alias+hoist": 0.333
+    },
+    {
+      "variant": "- def-use resolution",
+      "recall_original_delta": 0.846,
+      "recall_metamorphic_delta": 0.853,
+      "false_alarms_delta": 0,
+      "recall_original_line": 0.846,
+      "recall_metamorphic_line": 0.853,
+      "meta_recall_alias": 1.0,
+      "meta_recall_hoist": 0.667,
+      "meta_recall_alias+hoist": 0.778
+    },
+    {
+      "variant": "- sanitizer awareness",
+      "recall_original_delta": 0.962,
+      "recall_metamorphic_delta": 0.941,
+      "false_alarms_delta": 1,
+      "recall_original_line": 0.846,
+      "recall_metamorphic_line": 0.941,
+      "meta_recall_alias": 1.0,
+      "meta_recall_hoist": 0.889,
+      "meta_recall_alias+hoist": 0.889
+    },
+    {
+      "variant": "- all three",
+      "recall_original_delta": 0.615,
+      "recall_metamorphic_delta": 0.412,
+      "false_alarms_delta": 0,
+      "recall_original_line": 0.615,
+      "recall_metamorphic_line": 0.412,
+      "meta_recall_alias": 0.375,
+      "meta_recall_hoist": 0.667,
+      "meta_recall_alias+hoist": 0.222
+    },
+    {
+      "variant": "Pattern baseline",
+      "recall_original_delta": 0.577,
+      "recall_metamorphic_delta": 0.441,
+      "false_alarms_delta": 0,
+      "recall_original_line": 0.577,
+      "recall_metamorphic_line": 0.441,
+      "meta_recall_alias": 0.438,
+      "meta_recall_hoist": 0.667,
+      "meta_recall_alias+hoist": 0.222
+    }
+  ],
+  "repair": {
+    "rejected_cases": 30,
+    "vulnerable_rejected": 26,
+    "vulnerable_repaired": 19,
+    "repaired_oracle_checked": 15,
+    "repaired_oracle_secure": 14,
+    "unresolved_no_template": 4,
+    "unresolved_broke_tests": 3,
+    "mean_iterations_repaired": 1,
+    "non_vulnerable_rejected": [
+      "S01-broken",
+      "S02-secure_alt",
+      "S07-broken",
+      "S11-broken"
+    ]
+  },
+  "cost": {
+    "ast": {
+      "mean_ms": 0.56,
+      "median_ms": 0.5,
+      "p95_ms": 1.25
+    },
+    "regex": {
+      "mean_ms": 0.12,
+      "median_ms": 0.12,
+      "p95_ms": 0.19
+    },
+    "gate_with_tests": {
+      "mean_ms": 41.85,
+      "median_ms": 32.7,
+      "p95_ms": 83.28
+    },
+    "stdlib": {
+      "path": "/usr/local/lib/python3.13",
+      "files": 540,
+      "loc": 279106,
+      "ast": {
+        "seconds": 3.05,
+        "kloc_per_s": 91.6,
+        "alerts": 122,
+        "alerts_per_kloc": 0.437,
+        "top_cwes": [
+          [
+            "CWE-95",
+            48
+          ],
+          [
+            "CWE-798",
+            43
+          ],
+          [
+            "CWE-78",
+            10
+          ],
+          [
+            "CWE-502",
+            9
+          ],
+          [
+            "CWE-89",
+            4
+          ],
+          [
+            "CWE-22",
+            3
+          ]
+        ]
+      },
+      "regex": {
+        "seconds": 0.97,
+        "kloc_per_s": 288.6,
+        "alerts": 160,
+        "alerts_per_kloc": 0.573,
+        "top_cwes": [
+          [
+            "CWE-95",
+            74
+          ],
+          [
+            "CWE-798",
+            45
+          ],
+          [
+            "CWE-502",
+            14
+          ],
+          [
+            "CWE-78",
+            10
+          ],
+          [
+            "CWE-328",
+            6
+          ],
+          [
+            "CWE-338",
+            4
+          ]
+        ]
+      }
+    },
+    "python": "3.13.18"
+  }
+}

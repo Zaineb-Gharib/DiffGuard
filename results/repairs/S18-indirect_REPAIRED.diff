@@ -1,0 +1,10 @@
+--- a/S18-indirect.py
++++ b/S18-indirect.py
+@@ -3,5 +3,7 @@
+ 
+ def read_upload(base_dir, name):
+     path = os.path.join(base_dir, name)
++    if not os.path.realpath(path).startswith(os.path.realpath(base_dir) + os.sep):
++        raise ValueError("path escapes the allowed directory")
+     with open(path, "rb") as fh:
+         return fh.read()

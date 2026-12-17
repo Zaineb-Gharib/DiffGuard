@@ -1,0 +1,9 @@
+--- a/S13-direct.py
++++ b/S13-direct.py
+@@ -1,5 +1,5 @@
+ import json
+-import xml.etree.ElementTree as ET
++import defusedxml.ElementTree as ET
+ 
+ 
+ def parse_settings(text):

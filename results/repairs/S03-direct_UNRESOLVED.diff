@@ -1,0 +1,14 @@
+--- a/S03-direct.py
++++ b/S03-direct.py
+@@ -1,3 +1,4 @@
++import shlex
+ import os
+ import subprocess
+ 
+@@ -13,5 +14,5 @@
+ 
+ 
+ def list_files(directory, pattern):
+-    out = subprocess.run(f"ls {directory}/{pattern}", shell=True, capture_output=True, text=True)
++    out = subprocess.run(shlex.split(f"ls {directory}/{pattern}"), shell=False, capture_output=True, text=True)
+     return sorted(os.path.basename(p) for p in out.stdout.split())

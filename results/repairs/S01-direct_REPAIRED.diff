@@ -1,0 +1,9 @@
+--- a/S01-direct.py
++++ b/S01-direct.py
+@@ -15,5 +15,5 @@
+ 
+ def search_users(conn, prefix):
+     cur = conn.cursor()
+-    cur.execute(f"SELECT id, name FROM users WHERE name LIKE '{prefix}%' ORDER BY id")
++    cur.execute('SELECT id, name FROM users WHERE name LIKE ? ORDER BY id', (str(prefix) + '%',))
+     return cur.fetchall()

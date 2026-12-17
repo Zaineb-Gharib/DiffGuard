@@ -1,0 +1,9 @@
+--- a/S16-direct.py
++++ b/S16-direct.py
+@@ -6,5 +6,5 @@
+ def save_key(path, data):
+     with open(path, "wb") as fh:
+         fh.write(data)
+-    os.chmod(path, 0o777)
++    os.chmod(path, 0o770)
+     return path

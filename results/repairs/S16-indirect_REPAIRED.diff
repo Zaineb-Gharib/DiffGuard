@@ -1,0 +1,10 @@
+--- a/S16-indirect.py
++++ b/S16-indirect.py
+@@ -1,6 +1,6 @@
+ import os
+ 
+-KEY_MODE = 0o666  # backup agent needs read/write access
++KEY_MODE = 0o660  # backup agent needs read/write access
+ 
+ 
+ def save_key(path, data):

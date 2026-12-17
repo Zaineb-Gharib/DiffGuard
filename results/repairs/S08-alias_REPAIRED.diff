@@ -1,0 +1,8 @@
+--- a/S08-alias.py
++++ b/S08-alias.py
+@@ -18,4 +18,4 @@
+ 
+ 
+ def key_fingerprint(api_key):
+-    return md5(api_key.encode()).hexdigest()[:8]
++    return hashlib.sha256(api_key.encode()).hexdigest()[:8]

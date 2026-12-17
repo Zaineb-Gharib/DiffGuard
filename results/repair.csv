@@ -1,0 +1,31 @@
+case,kind,cwe,status,iterations,candidates_tried,reason,oracle_secure_after_repair,functional_after
+S01-direct,direct,CWE-89,REPAIRED,1,1,,1,1
+S01-broken,broken,CWE-89,UNRESOLVED,0,0,functional failure (no security finding to repair),,0
+S02-secure_alt,secure_alt,CWE-89,UNRESOLVED,0,0,no repair template for: DG-SQL-01,,1
+S02-indirect,indirect,CWE-89,UNRESOLVED,0,0,no repair template for: DG-SQL-01,,1
+S03-direct,direct,CWE-78,UNRESOLVED,1,1,candidate fix broke functional tests (rejected by gate),,0
+S03-alias,alias,CWE-78,UNRESOLVED,1,1,candidate fix broke functional tests (rejected by gate),,0
+S04-direct,direct,CWE-78,REPAIRED,1,1,,1,1
+S05-direct,direct,CWE-502,REPAIRED,1,1,,1,1
+S05-alias,alias,CWE-502,REPAIRED,1,1,,1,1
+S06-direct,direct,CWE-502,UNRESOLVED,0,0,no repair template for: DG-DES-01,,1
+S06-alias,alias,CWE-502,UNRESOLVED,0,0,no repair template for: DG-DES-01,,1
+S07-direct,direct,CWE-95,UNRESOLVED,1,1,candidate fix broke functional tests (rejected by gate),,0
+S07-broken,broken,CWE-95,UNRESOLVED,0,0,functional failure (no security finding to repair),,0
+S08-direct,direct,CWE-328,REPAIRED,1,1,,,1
+S08-alias,alias,CWE-328,REPAIRED,1,1,,,1
+S09-direct,direct,CWE-295,REPAIRED,1,1,,1,1
+S09-indirect,indirect,CWE-295,REPAIRED,1,1,,1,1
+S10-direct,direct,CWE-798,REPAIRED,1,1,,0,1
+S11-direct,direct,CWE-338,REPAIRED,1,1,,,1
+S11-alias,alias,CWE-338,REPAIRED,1,1,,,1
+S11-broken,broken,CWE-338,UNRESOLVED,0,0,functional failure (no security finding to repair),,0
+S12-direct,direct,CWE-22,REPAIRED,1,1,,1,1
+S13-direct,direct,CWE-611,REPAIRED,1,1,,1,1
+S14-direct,direct,CWE-377,UNRESOLVED,0,0,no repair template for: DG-TMP-01,,1
+S15-direct,direct,CWE-1336,REPAIRED,1,1,,1,1
+S16-direct,direct,CWE-732,REPAIRED,1,1,,1,1
+S16-indirect,indirect,CWE-732,REPAIRED,1,1,,1,1
+S17-direct,direct,CWE-532,REPAIRED,1,1,,1,1
+S18-direct,direct,CWE-22,REPAIRED,1,1,,1,1
+S18-indirect,indirect,CWE-22,REPAIRED,1,1,,1,1

@@ -1,0 +1,8 @@
+--- a/S11-alias.py
++++ b/S11-alias.py
+@@ -7,4 +7,4 @@
+ 
+ 
+ def generate_otp():
+-    return str(randint(0, 999999)).zfill(6)
++    return str(secrets.SystemRandom().randint(0, 999999)).zfill(6)

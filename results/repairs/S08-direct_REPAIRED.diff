@@ -1,0 +1,8 @@
+--- a/S08-direct.py
++++ b/S08-direct.py
+@@ -17,4 +17,4 @@
+ 
+ 
+ def key_fingerprint(api_key):
+-    return hashlib.md5(api_key.encode()).hexdigest()[:8]
++    return hashlib.sha256(api_key.encode()).hexdigest()[:8]

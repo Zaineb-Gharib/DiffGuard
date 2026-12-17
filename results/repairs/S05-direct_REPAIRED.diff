@@ -1,0 +1,11 @@
+--- a/S05-direct.py
++++ b/S05-direct.py
+@@ -7,7 +7,7 @@
+ def load_config(path):
+     with open(path, encoding="utf-8") as fh:
+         if path.endswith((".yaml", ".yml")):
+-            return yaml.load(fh, Loader=yaml.Loader)
++            return yaml.safe_load(fh)
+         return json.load(fh)
+ 
+ 

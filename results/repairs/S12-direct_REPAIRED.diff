@@ -1,0 +1,10 @@
+--- a/S12-direct.py
++++ b/S12-direct.py
+@@ -11,6 +11,6 @@
+ 
+ def extract_package(archive_path, dest_dir):
+     with tarfile.open(archive_path) as tar:
+-        tar.extractall(dest_dir)
++        tar.extractall(dest_dir, filter="data")
+     with open(os.path.join(dest_dir, "manifest.json"), encoding="utf-8") as fh:
+         return json.load(fh)

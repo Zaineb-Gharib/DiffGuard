@@ -1,0 +1,12 @@
+--- a/S07-direct.py
++++ b/S07-direct.py
+@@ -1,7 +1,8 @@
++import ast
+ def parse_number(text):
+     return float(text.strip())
+ 
+ 
+ def evaluate(expression):
+     # builtins removed so only arithmetic is possible
+-    return eval(expression, {"__builtins__": {}})
++    return ast.literal_eval(expression, {"__builtins__": {}})

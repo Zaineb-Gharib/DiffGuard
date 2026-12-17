@@ -1,0 +1,15 @@
+--- a/S04-direct.py
++++ b/S04-direct.py
+@@ -1,3 +1,5 @@
++import shlex
++import subprocess
+ import os
+ import shutil
+ 
+@@ -7,5 +9,5 @@
+ 
+ 
+ def compress(path):
+-    os.system(f"gzip -k -f {path}")
++    subprocess.run(shlex.split(f"gzip -k -f {path}")).returncode
+     return path + ".gz"

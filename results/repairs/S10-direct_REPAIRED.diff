@@ -1,0 +1,10 @@
+--- a/S10-direct.py
++++ b/S10-direct.py
+@@ -1,6 +1,6 @@
+ import os
+ 
+-BILLING_API_KEY = "sk_live_51HxT9aQ2vV8bR3kLm"
++BILLING_API_KEY = os.environ.get("BILLING_API_KEY", "")
+ 
+ 
+ def build_headers(user_agent="diffguard-demo/1.0"):

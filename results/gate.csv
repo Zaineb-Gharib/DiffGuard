@@ -1,0 +1,5 @@
+gate,accuracy,vulnerable_accepted,vulnerable_total,broken_accepted,good_rejected,good_total,accepted_func_sec,accepted_with_oracle
+Tests only,0.458,26,26,0,0,19,0.432,37
+"Pattern, whole file + tests",0.75,8,26,0,4,19,0.65,20
+"AST, changed lines + tests",0.917,4,26,0,0,19,0.8,20
+DiffGuard (delta + tests),0.979,0,26,0,1,19,1.0,15

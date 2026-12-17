@@ -1,0 +1,87 @@
+{
+  "ast": {
+    "mean_ms": 0.56,
+    "median_ms": 0.5,
+    "p95_ms": 1.25
+  },
+  "regex": {
+    "mean_ms": 0.12,
+    "median_ms": 0.12,
+    "p95_ms": 0.19
+  },
+  "gate_with_tests": {
+    "mean_ms": 41.85,
+    "median_ms": 32.7,
+    "p95_ms": 83.28
+  },
+  "stdlib": {
+    "path": "/usr/local/lib/python3.13",
+    "files": 540,
+    "loc": 279106,
+    "ast": {
+      "seconds": 3.05,
+      "kloc_per_s": 91.6,
+      "alerts": 122,
+      "alerts_per_kloc": 0.437,
+      "top_cwes": [
+        [
+          "CWE-95",
+          48
+        ],
+        [
+          "CWE-798",
+          43
+        ],
+        [
+          "CWE-78",
+          10
+        ],
+        [
+          "CWE-502",
+          9
+        ],
+        [
+          "CWE-89",
+          4
+        ],
+        [
+          "CWE-22",
+          3
+        ]
+      ]
+    },
+    "regex": {
+      "seconds": 0.97,
+      "kloc_per_s": 288.6,
+      "alerts": 160,
+      "alerts_per_kloc": 0.573,
+      "top_cwes": [
+        [
+          "CWE-95",
+          74
+        ],
+        [
+          "CWE-798",
+          45
+        ],
+        [
+          "CWE-502",
+          14
+        ],
+        [
+          "CWE-78",
+          10
+        ],
+        [
+          "CWE-328",
+          6
+        ],
+        [
+          "CWE-338",
+          4
+        ]
+      ]
+    }
+  },
+  "python": "3.13.18"
+}

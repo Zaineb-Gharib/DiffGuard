@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it."
+title: "DiffGuard: Design and Evaluation of a Lightweight Security Verification Framework for LLM-Assisted Code Modification"
+authors:
+  - family-names: Gharib
+    given-names: Zineb
+type: software
+version: "0.1.0"
+license: MIT

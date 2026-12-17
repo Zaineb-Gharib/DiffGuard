@@ -1,0 +1,13 @@
+--- a/S15-direct.py
++++ b/S15-direct.py
+@@ -17,8 +17,8 @@
+ @app.route("/greet")
+ def greet():
+     name = request.args.get("name", "world")
+-    return render_template_string(f"<h1>Hello {name}</h1>")
++    return render_template_string('<h1>Hello {{ v0 }}</h1>', v0=name)
+ 
+ 
+ if __name__ == "__main__":
+-    app.run(debug=True)
++    app.run(debug=False)

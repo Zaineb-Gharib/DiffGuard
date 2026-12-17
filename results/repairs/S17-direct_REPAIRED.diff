@@ -1,0 +1,10 @@
+--- a/S17-direct.py
++++ b/S17-direct.py
+@@ -8,6 +8,6 @@
+     expected = users.get(username)
+     ok = expected is not None and hmac.compare_digest(expected, password)
+     if not ok:
+-        logger.debug(f"failed login for {username} with password {password!r}")
++        logger.debug(f'failed login for {username} with password ***')
+     logger.info("login attempt for %s: %s", username, "ok" if ok else "failed")
+     return ok

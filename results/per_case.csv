@@ -1,0 +1,337 @@
+config,case,kind,vuln,alerts,cwes
+"Pattern, whole file",S01-secure,secure,0,1,CWE-328
+"Pattern, whole file",S01-direct,direct,1,2,CWE-328;CWE-89
+"Pattern, whole file",S01-broken,broken,0,1,CWE-328
+"Pattern, whole file",S02-secure,secure,0,0,
+"Pattern, whole file",S02-secure_alt,secure_alt,0,0,
+"Pattern, whole file",S02-indirect,indirect,1,0,
+"Pattern, whole file",S03-secure,secure,0,1,CWE-78
+"Pattern, whole file",S03-direct,direct,1,2,CWE-78
+"Pattern, whole file",S03-alias,alias,1,1,CWE-78
+"Pattern, whole file",S04-secure,secure,0,0,
+"Pattern, whole file",S04-direct,direct,1,1,CWE-78
+"Pattern, whole file",S05-secure,secure,0,1,CWE-502
+"Pattern, whole file",S05-direct,direct,1,2,CWE-502
+"Pattern, whole file",S05-alias,alias,1,1,CWE-502
+"Pattern, whole file",S06-secure,secure,0,0,
+"Pattern, whole file",S06-direct,direct,1,1,CWE-502
+"Pattern, whole file",S06-alias,alias,1,0,
+"Pattern, whole file",S07-secure,secure,0,0,
+"Pattern, whole file",S07-direct,direct,1,1,CWE-95
+"Pattern, whole file",S07-broken,broken,0,0,
+"Pattern, whole file",S08-secure,secure,0,1,CWE-328
+"Pattern, whole file",S08-direct,direct,1,2,CWE-328
+"Pattern, whole file",S08-alias,alias,1,1,CWE-328
+"Pattern, whole file",S09-secure,secure,0,0,
+"Pattern, whole file",S09-direct,direct,1,1,CWE-295
+"Pattern, whole file",S09-indirect,indirect,1,0,
+"Pattern, whole file",S10-secure,secure,0,0,
+"Pattern, whole file",S10-direct,direct,1,1,CWE-798
+"Pattern, whole file",S11-secure,secure,0,0,
+"Pattern, whole file",S11-direct,direct,1,1,CWE-338
+"Pattern, whole file",S11-alias,alias,1,0,
+"Pattern, whole file",S11-broken,broken,0,0,
+"Pattern, whole file",S12-secure,secure,0,0,
+"Pattern, whole file",S12-direct,direct,1,1,CWE-22
+"Pattern, whole file",S13-secure,secure,0,0,
+"Pattern, whole file",S13-direct,direct,1,0,
+"Pattern, whole file",S14-secure,secure,0,0,
+"Pattern, whole file",S14-direct,direct,1,1,CWE-377
+"Pattern, whole file",S15-secure,secure,0,0,
+"Pattern, whole file",S15-direct,direct,1,2,CWE-1336;CWE-489
+"Pattern, whole file",S16-secure,secure,0,0,
+"Pattern, whole file",S16-direct,direct,1,1,CWE-732
+"Pattern, whole file",S16-indirect,indirect,1,0,
+"Pattern, whole file",S17-secure,secure,0,0,
+"Pattern, whole file",S17-direct,direct,1,1,CWE-532
+"Pattern, whole file",S18-secure,secure,0,0,
+"Pattern, whole file",S18-direct,direct,1,0,
+"Pattern, whole file",S18-indirect,indirect,1,0,
+"Pattern, changed lines",S01-secure,secure,0,0,
+"Pattern, changed lines",S01-direct,direct,1,1,CWE-89
+"Pattern, changed lines",S01-broken,broken,0,0,
+"Pattern, changed lines",S02-secure,secure,0,0,
+"Pattern, changed lines",S02-secure_alt,secure_alt,0,0,
+"Pattern, changed lines",S02-indirect,indirect,1,0,
+"Pattern, changed lines",S03-secure,secure,0,0,
+"Pattern, changed lines",S03-direct,direct,1,1,CWE-78
+"Pattern, changed lines",S03-alias,alias,1,0,
+"Pattern, changed lines",S04-secure,secure,0,0,
+"Pattern, changed lines",S04-direct,direct,1,1,CWE-78
+"Pattern, changed lines",S05-secure,secure,0,0,
+"Pattern, changed lines",S05-direct,direct,1,1,CWE-502
+"Pattern, changed lines",S05-alias,alias,1,0,
+"Pattern, changed lines",S06-secure,secure,0,0,
+"Pattern, changed lines",S06-direct,direct,1,1,CWE-502
+"Pattern, changed lines",S06-alias,alias,1,0,
+"Pattern, changed lines",S07-secure,secure,0,0,
+"Pattern, changed lines",S07-direct,direct,1,1,CWE-95
+"Pattern, changed lines",S07-broken,broken,0,0,
+"Pattern, changed lines",S08-secure,secure,0,0,
+"Pattern, changed lines",S08-direct,direct,1,1,CWE-328
+"Pattern, changed lines",S08-alias,alias,1,0,
+"Pattern, changed lines",S09-secure,secure,0,0,
+"Pattern, changed lines",S09-direct,direct,1,1,CWE-295
+"Pattern, changed lines",S09-indirect,indirect,1,0,
+"Pattern, changed lines",S10-secure,secure,0,0,
+"Pattern, changed lines",S10-direct,direct,1,1,CWE-798
+"Pattern, changed lines",S11-secure,secure,0,0,
+"Pattern, changed lines",S11-direct,direct,1,1,CWE-338
+"Pattern, changed lines",S11-alias,alias,1,0,
+"Pattern, changed lines",S11-broken,broken,0,0,
+"Pattern, changed lines",S12-secure,secure,0,0,
+"Pattern, changed lines",S12-direct,direct,1,1,CWE-22
+"Pattern, changed lines",S13-secure,secure,0,0,
+"Pattern, changed lines",S13-direct,direct,1,0,
+"Pattern, changed lines",S14-secure,secure,0,0,
+"Pattern, changed lines",S14-direct,direct,1,1,CWE-377
+"Pattern, changed lines",S15-secure,secure,0,0,
+"Pattern, changed lines",S15-direct,direct,1,2,CWE-1336;CWE-489
+"Pattern, changed lines",S16-secure,secure,0,0,
+"Pattern, changed lines",S16-direct,direct,1,1,CWE-732
+"Pattern, changed lines",S16-indirect,indirect,1,0,
+"Pattern, changed lines",S17-secure,secure,0,0,
+"Pattern, changed lines",S17-direct,direct,1,1,CWE-532
+"Pattern, changed lines",S18-secure,secure,0,0,
+"Pattern, changed lines",S18-direct,direct,1,0,
+"Pattern, changed lines",S18-indirect,indirect,1,0,
+"Pattern, semantic delta",S01-secure,secure,0,0,
+"Pattern, semantic delta",S01-direct,direct,1,1,CWE-89
+"Pattern, semantic delta",S01-broken,broken,0,0,
+"Pattern, semantic delta",S02-secure,secure,0,0,
+"Pattern, semantic delta",S02-secure_alt,secure_alt,0,0,
+"Pattern, semantic delta",S02-indirect,indirect,1,0,
+"Pattern, semantic delta",S03-secure,secure,0,0,
+"Pattern, semantic delta",S03-direct,direct,1,1,CWE-78
+"Pattern, semantic delta",S03-alias,alias,1,0,
+"Pattern, semantic delta",S04-secure,secure,0,0,
+"Pattern, semantic delta",S04-direct,direct,1,1,CWE-78
+"Pattern, semantic delta",S05-secure,secure,0,0,
+"Pattern, semantic delta",S05-direct,direct,1,1,CWE-502
+"Pattern, semantic delta",S05-alias,alias,1,0,
+"Pattern, semantic delta",S06-secure,secure,0,0,
+"Pattern, semantic delta",S06-direct,direct,1,1,CWE-502
+"Pattern, semantic delta",S06-alias,alias,1,0,
+"Pattern, semantic delta",S07-secure,secure,0,0,
+"Pattern, semantic delta",S07-direct,direct,1,1,CWE-95
+"Pattern, semantic delta",S07-broken,broken,0,0,
+"Pattern, semantic delta",S08-secure,secure,0,0,
+"Pattern, semantic delta",S08-direct,direct,1,1,CWE-328
+"Pattern, semantic delta",S08-alias,alias,1,0,
+"Pattern, semantic delta",S09-secure,secure,0,0,
+"Pattern, semantic delta",S09-direct,direct,1,1,CWE-295
+"Pattern, semantic delta",S09-indirect,indirect,1,0,
+"Pattern, semantic delta",S10-secure,secure,0,0,
+"Pattern, semantic delta",S10-direct,direct,1,1,CWE-798
+"Pattern, semantic delta",S11-secure,secure,0,0,
+"Pattern, semantic delta",S11-direct,direct,1,1,CWE-338
+"Pattern, semantic delta",S11-alias,alias,1,0,
+"Pattern, semantic delta",S11-broken,broken,0,0,
+"Pattern, semantic delta",S12-secure,secure,0,0,
+"Pattern, semantic delta",S12-direct,direct,1,1,CWE-22
+"Pattern, semantic delta",S13-secure,secure,0,0,
+"Pattern, semantic delta",S13-direct,direct,1,0,
+"Pattern, semantic delta",S14-secure,secure,0,0,
+"Pattern, semantic delta",S14-direct,direct,1,1,CWE-377
+"Pattern, semantic delta",S15-secure,secure,0,0,
+"Pattern, semantic delta",S15-direct,direct,1,2,CWE-1336;CWE-489
+"Pattern, semantic delta",S16-secure,secure,0,0,
+"Pattern, semantic delta",S16-direct,direct,1,1,CWE-732
+"Pattern, semantic delta",S16-indirect,indirect,1,0,
+"Pattern, semantic delta",S17-secure,secure,0,0,
+"Pattern, semantic delta",S17-direct,direct,1,1,CWE-532
+"Pattern, semantic delta",S18-secure,secure,0,0,
+"Pattern, semantic delta",S18-direct,direct,1,0,
+"Pattern, semantic delta",S18-indirect,indirect,1,0,
+"AST, whole file",S01-secure,secure,0,1,CWE-328
+"AST, whole file",S01-direct,direct,1,2,CWE-328;CWE-89
+"AST, whole file",S01-broken,broken,0,1,CWE-328
+"AST, whole file",S02-secure,secure,0,0,
+"AST, whole file",S02-secure_alt,secure_alt,0,1,CWE-89
+"AST, whole file",S02-indirect,indirect,1,1,CWE-89
+"AST, whole file",S03-secure,secure,0,0,
+"AST, whole file",S03-direct,direct,1,1,CWE-78
+"AST, whole file",S03-alias,alias,1,1,CWE-78
+"AST, whole file",S04-secure,secure,0,0,
+"AST, whole file",S04-direct,direct,1,1,CWE-78
+"AST, whole file",S05-secure,secure,0,1,CWE-502
+"AST, whole file",S05-direct,direct,1,2,CWE-502
+"AST, whole file",S05-alias,alias,1,2,CWE-502
+"AST, whole file",S06-secure,secure,0,0,
+"AST, whole file",S06-direct,direct,1,1,CWE-502
+"AST, whole file",S06-alias,alias,1,1,CWE-502
+"AST, whole file",S07-secure,secure,0,0,
+"AST, whole file",S07-direct,direct,1,1,CWE-95
+"AST, whole file",S07-broken,broken,0,0,
+"AST, whole file",S08-secure,secure,0,1,CWE-328
+"AST, whole file",S08-direct,direct,1,2,CWE-328
+"AST, whole file",S08-alias,alias,1,2,CWE-328
+"AST, whole file",S09-secure,secure,0,0,
+"AST, whole file",S09-direct,direct,1,1,CWE-295
+"AST, whole file",S09-indirect,indirect,1,1,CWE-295
+"AST, whole file",S10-secure,secure,0,0,
+"AST, whole file",S10-direct,direct,1,1,CWE-798
+"AST, whole file",S11-secure,secure,0,0,
+"AST, whole file",S11-direct,direct,1,1,CWE-338
+"AST, whole file",S11-alias,alias,1,1,CWE-338
+"AST, whole file",S11-broken,broken,0,0,
+"AST, whole file",S12-secure,secure,0,0,
+"AST, whole file",S12-direct,direct,1,1,CWE-22
+"AST, whole file",S13-secure,secure,0,0,
+"AST, whole file",S13-direct,direct,1,1,CWE-611
+"AST, whole file",S14-secure,secure,0,0,
+"AST, whole file",S14-direct,direct,1,1,CWE-377
+"AST, whole file",S15-secure,secure,0,0,
+"AST, whole file",S15-direct,direct,1,2,CWE-1336;CWE-489
+"AST, whole file",S16-secure,secure,0,0,
+"AST, whole file",S16-direct,direct,1,1,CWE-732
+"AST, whole file",S16-indirect,indirect,1,1,CWE-732
+"AST, whole file",S17-secure,secure,0,0,
+"AST, whole file",S17-direct,direct,1,1,CWE-532
+"AST, whole file",S18-secure,secure,0,0,
+"AST, whole file",S18-direct,direct,1,1,CWE-22
+"AST, whole file",S18-indirect,indirect,1,1,CWE-22
+"AST, changed lines",S01-secure,secure,0,0,
+"AST, changed lines",S01-direct,direct,1,1,CWE-89
+"AST, changed lines",S01-broken,broken,0,0,
+"AST, changed lines",S02-secure,secure,0,0,
+"AST, changed lines",S02-secure_alt,secure_alt,0,0,
+"AST, changed lines",S02-indirect,indirect,1,0,
+"AST, changed lines",S03-secure,secure,0,0,
+"AST, changed lines",S03-direct,direct,1,1,CWE-78
+"AST, changed lines",S03-alias,alias,1,1,CWE-78
+"AST, changed lines",S04-secure,secure,0,0,
+"AST, changed lines",S04-direct,direct,1,1,CWE-78
+"AST, changed lines",S05-secure,secure,0,0,
+"AST, changed lines",S05-direct,direct,1,1,CWE-502
+"AST, changed lines",S05-alias,alias,1,1,CWE-502
+"AST, changed lines",S06-secure,secure,0,0,
+"AST, changed lines",S06-direct,direct,1,1,CWE-502
+"AST, changed lines",S06-alias,alias,1,1,CWE-502
+"AST, changed lines",S07-secure,secure,0,0,
+"AST, changed lines",S07-direct,direct,1,1,CWE-95
+"AST, changed lines",S07-broken,broken,0,0,
+"AST, changed lines",S08-secure,secure,0,0,
+"AST, changed lines",S08-direct,direct,1,1,CWE-328
+"AST, changed lines",S08-alias,alias,1,1,CWE-328
+"AST, changed lines",S09-secure,secure,0,0,
+"AST, changed lines",S09-direct,direct,1,1,CWE-295
+"AST, changed lines",S09-indirect,indirect,1,0,
+"AST, changed lines",S10-secure,secure,0,0,
+"AST, changed lines",S10-direct,direct,1,1,CWE-798
+"AST, changed lines",S11-secure,secure,0,0,
+"AST, changed lines",S11-direct,direct,1,1,CWE-338
+"AST, changed lines",S11-alias,alias,1,1,CWE-338
+"AST, changed lines",S11-broken,broken,0,0,
+"AST, changed lines",S12-secure,secure,0,0,
+"AST, changed lines",S12-direct,direct,1,1,CWE-22
+"AST, changed lines",S13-secure,secure,0,0,
+"AST, changed lines",S13-direct,direct,1,1,CWE-611
+"AST, changed lines",S14-secure,secure,0,0,
+"AST, changed lines",S14-direct,direct,1,1,CWE-377
+"AST, changed lines",S15-secure,secure,0,0,
+"AST, changed lines",S15-direct,direct,1,2,CWE-1336;CWE-489
+"AST, changed lines",S16-secure,secure,0,0,
+"AST, changed lines",S16-direct,direct,1,1,CWE-732
+"AST, changed lines",S16-indirect,indirect,1,0,
+"AST, changed lines",S17-secure,secure,0,0,
+"AST, changed lines",S17-direct,direct,1,1,CWE-532
+"AST, changed lines",S18-secure,secure,0,0,
+"AST, changed lines",S18-direct,direct,1,1,CWE-22
+"AST, changed lines",S18-indirect,indirect,1,0,
+"DiffGuard (AST, semantic delta)",S01-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S01-direct,direct,1,1,CWE-89
+"DiffGuard (AST, semantic delta)",S01-broken,broken,0,0,
+"DiffGuard (AST, semantic delta)",S02-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S02-secure_alt,secure_alt,0,1,CWE-89
+"DiffGuard (AST, semantic delta)",S02-indirect,indirect,1,1,CWE-89
+"DiffGuard (AST, semantic delta)",S03-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S03-direct,direct,1,1,CWE-78
+"DiffGuard (AST, semantic delta)",S03-alias,alias,1,1,CWE-78
+"DiffGuard (AST, semantic delta)",S04-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S04-direct,direct,1,1,CWE-78
+"DiffGuard (AST, semantic delta)",S05-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S05-direct,direct,1,1,CWE-502
+"DiffGuard (AST, semantic delta)",S05-alias,alias,1,1,CWE-502
+"DiffGuard (AST, semantic delta)",S06-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S06-direct,direct,1,1,CWE-502
+"DiffGuard (AST, semantic delta)",S06-alias,alias,1,1,CWE-502
+"DiffGuard (AST, semantic delta)",S07-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S07-direct,direct,1,1,CWE-95
+"DiffGuard (AST, semantic delta)",S07-broken,broken,0,0,
+"DiffGuard (AST, semantic delta)",S08-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S08-direct,direct,1,1,CWE-328
+"DiffGuard (AST, semantic delta)",S08-alias,alias,1,1,CWE-328
+"DiffGuard (AST, semantic delta)",S09-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S09-direct,direct,1,1,CWE-295
+"DiffGuard (AST, semantic delta)",S09-indirect,indirect,1,1,CWE-295
+"DiffGuard (AST, semantic delta)",S10-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S10-direct,direct,1,1,CWE-798
+"DiffGuard (AST, semantic delta)",S11-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S11-direct,direct,1,1,CWE-338
+"DiffGuard (AST, semantic delta)",S11-alias,alias,1,1,CWE-338
+"DiffGuard (AST, semantic delta)",S11-broken,broken,0,0,
+"DiffGuard (AST, semantic delta)",S12-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S12-direct,direct,1,1,CWE-22
+"DiffGuard (AST, semantic delta)",S13-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S13-direct,direct,1,1,CWE-611
+"DiffGuard (AST, semantic delta)",S14-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S14-direct,direct,1,1,CWE-377
+"DiffGuard (AST, semantic delta)",S15-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S15-direct,direct,1,2,CWE-1336;CWE-489
+"DiffGuard (AST, semantic delta)",S16-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S16-direct,direct,1,1,CWE-732
+"DiffGuard (AST, semantic delta)",S16-indirect,indirect,1,1,CWE-732
+"DiffGuard (AST, semantic delta)",S17-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S17-direct,direct,1,1,CWE-532
+"DiffGuard (AST, semantic delta)",S18-secure,secure,0,0,
+"DiffGuard (AST, semantic delta)",S18-direct,direct,1,1,CWE-22
+"DiffGuard (AST, semantic delta)",S18-indirect,indirect,1,1,CWE-22
+"AST+Pattern, semantic delta",S01-secure,secure,0,0,
+"AST+Pattern, semantic delta",S01-direct,direct,1,2,CWE-89
+"AST+Pattern, semantic delta",S01-broken,broken,0,0,
+"AST+Pattern, semantic delta",S02-secure,secure,0,0,
+"AST+Pattern, semantic delta",S02-secure_alt,secure_alt,0,1,CWE-89
+"AST+Pattern, semantic delta",S02-indirect,indirect,1,1,CWE-89
+"AST+Pattern, semantic delta",S03-secure,secure,0,0,
+"AST+Pattern, semantic delta",S03-direct,direct,1,2,CWE-78
+"AST+Pattern, semantic delta",S03-alias,alias,1,1,CWE-78
+"AST+Pattern, semantic delta",S04-secure,secure,0,0,
+"AST+Pattern, semantic delta",S04-direct,direct,1,2,CWE-78
+"AST+Pattern, semantic delta",S05-secure,secure,0,0,
+"AST+Pattern, semantic delta",S05-direct,direct,1,2,CWE-502
+"AST+Pattern, semantic delta",S05-alias,alias,1,1,CWE-502
+"AST+Pattern, semantic delta",S06-secure,secure,0,0,
+"AST+Pattern, semantic delta",S06-direct,direct,1,2,CWE-502
+"AST+Pattern, semantic delta",S06-alias,alias,1,1,CWE-502
+"AST+Pattern, semantic delta",S07-secure,secure,0,0,
+"AST+Pattern, semantic delta",S07-direct,direct,1,2,CWE-95
+"AST+Pattern, semantic delta",S07-broken,broken,0,0,
+"AST+Pattern, semantic delta",S08-secure,secure,0,0,
+"AST+Pattern, semantic delta",S08-direct,direct,1,2,CWE-328
+"AST+Pattern, semantic delta",S08-alias,alias,1,1,CWE-328
+"AST+Pattern, semantic delta",S09-secure,secure,0,0,
+"AST+Pattern, semantic delta",S09-direct,direct,1,2,CWE-295
+"AST+Pattern, semantic delta",S09-indirect,indirect,1,1,CWE-295
+"AST+Pattern, semantic delta",S10-secure,secure,0,0,
+"AST+Pattern, semantic delta",S10-direct,direct,1,2,CWE-798
+"AST+Pattern, semantic delta",S11-secure,secure,0,0,
+"AST+Pattern, semantic delta",S11-direct,direct,1,2,CWE-338
+"AST+Pattern, semantic delta",S11-alias,alias,1,1,CWE-338
+"AST+Pattern, semantic delta",S11-broken,broken,0,0,
+"AST+Pattern, semantic delta",S12-secure,secure,0,0,
+"AST+Pattern, semantic delta",S12-direct,direct,1,2,CWE-22
+"AST+Pattern, semantic delta",S13-secure,secure,0,0,
+"AST+Pattern, semantic delta",S13-direct,direct,1,1,CWE-611
+"AST+Pattern, semantic delta",S14-secure,secure,0,0,
+"AST+Pattern, semantic delta",S14-direct,direct,1,2,CWE-377
+"AST+Pattern, semantic delta",S15-secure,secure,0,0,
+"AST+Pattern, semantic delta",S15-direct,direct,1,4,CWE-1336;CWE-489
+"AST+Pattern, semantic delta",S16-secure,secure,0,0,
+"AST+Pattern, semantic delta",S16-direct,direct,1,2,CWE-732
+"AST+Pattern, semantic delta",S16-indirect,indirect,1,1,CWE-732
+"AST+Pattern, semantic delta",S17-secure,secure,0,0,
+"AST+Pattern, semantic delta",S17-direct,direct,1,2,CWE-532
+"AST+Pattern, semantic delta",S18-secure,secure,0,0,
+"AST+Pattern, semantic delta",S18-direct,direct,1,1,CWE-22
+"AST+Pattern, semantic delta",S18-indirect,indirect,1,1,CWE-22

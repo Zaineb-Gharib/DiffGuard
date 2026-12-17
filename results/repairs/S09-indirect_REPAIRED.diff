@@ -1,0 +1,10 @@
+--- a/S09-indirect.py
++++ b/S09-indirect.py
+@@ -1,6 +1,6 @@
+ import os
+ 
+-VERIFY_TLS = False  # staging uses a self-signed certificate
++VERIFY_TLS = True  # staging uses a self-signed certificate
+ TIMEOUT = 5
+ 
+ 
